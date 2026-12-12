@@ -1,0 +1,13 @@
+category_id,category_name,parent_group
+1,Electronics,Tech
+2,Mobiles,Tech
+3,Fashion - Men,Fashion
+4,Fashion - Women,Fashion
+5,Home & Kitchen,Home
+6,Beauty,Lifestyle
+7,Books,Lifestyle
+8,Sports,Lifestyle
+9,Toys,Lifestyle
+10,Grocery,Daily Needs
+11,Furniture,Home
+12,Appliances,Home

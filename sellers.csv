@@ -1,0 +1,501 @@
+seller_id,seller_name,city,state,joined_date
+1,Seller_0001,Hyderabad,Telangana,2022-07-24
+2,Seller_0002,Chennai,Tamil Nadu,2021-03-29
+3,Seller_0003,Kochi,Kerala,2022-09-27
+4,Seller_0004,Kochi,Kerala,2021-11-03
+5,Seller_0005,Lucknow,Uttar Pradesh,2021-09-22
+6,Seller_0006,Indore,Madhya Pradesh,2022-10-31
+7,Seller_0007,Bhubaneswar,Odisha,2021-06-30
+8,Seller_0008,Lucknow,Uttar Pradesh,2022-02-13
+9,Seller_0009,Delhi,Delhi,2021-10-05
+10,Seller_0010,Patna,Bihar,2022-09-16
+11,Seller_0011,Nagpur,Maharashtra,2021-10-04
+12,Seller_0012,Gurgaon,Haryana,2022-09-11
+13,Seller_0013,Chennai,Tamil Nadu,2022-06-02
+14,Seller_0014,Lucknow,Uttar Pradesh,2023-01-25
+15,Seller_0015,Lucknow,Uttar Pradesh,2022-10-31
+16,Seller_0016,Lucknow,Uttar Pradesh,2022-01-09
+17,Seller_0017,Ahmedabad,Gujarat,2022-09-30
+18,Seller_0018,Lucknow,Uttar Pradesh,2022-02-19
+19,Seller_0019,Surat,Gujarat,2021-06-02
+20,Seller_0020,Surat,Gujarat,2023-04-18
+21,Seller_0021,Surat,Gujarat,2023-02-09
+22,Seller_0022,Bengaluru,Karnataka,2022-03-02
+23,Seller_0023,Ahmedabad,Gujarat,2022-06-26
+24,Seller_0024,Bengaluru,Karnataka,2022-05-05
+25,Seller_0025,Patna,Bihar,2021-08-19
+26,Seller_0026,Surat,Gujarat,2021-10-11
+27,Seller_0027,Indore,Madhya Pradesh,2022-05-06
+28,Seller_0028,Chennai,Tamil Nadu,2022-05-20
+29,Seller_0029,Pune,Maharashtra,2021-07-04
+30,Seller_0030,Hyderabad,Telangana,2021-09-25
+31,Seller_0031,Lucknow,Uttar Pradesh,2021-10-09
+32,Seller_0032,Kochi,Kerala,2021-09-09
+33,Seller_0033,Patna,Bihar,2022-10-02
+34,Seller_0034,Ahmedabad,Gujarat,2022-03-22
+35,Seller_0035,Gurgaon,Haryana,2021-06-21
+36,Seller_0036,Mumbai,Maharashtra,2023-01-01
+37,Seller_0037,Nagpur,Maharashtra,2022-07-27
+38,Seller_0038,Bengaluru,Karnataka,2023-06-16
+39,Seller_0039,Bhopal,Madhya Pradesh,2022-08-25
+40,Seller_0040,Pune,Maharashtra,2021-08-26
+41,Seller_0041,Delhi,Delhi,2023-05-22
+42,Seller_0042,Kolkata,West Bengal,2023-03-18
+43,Seller_0043,Pune,Maharashtra,2023-04-11
+44,Seller_0044,Pune,Maharashtra,2022-01-01
+45,Seller_0045,Kochi,Kerala,2022-06-21
+46,Seller_0046,Chennai,Tamil Nadu,2021-01-23
+47,Seller_0047,Surat,Gujarat,2022-08-21
+48,Seller_0048,Surat,Gujarat,2021-12-22
+49,Seller_0049,Bhubaneswar,Odisha,2023-04-26
+50,Seller_0050,Jaipur,Rajasthan,2021-07-29
+51,Seller_0051,Jaipur,Rajasthan,2021-12-18
+52,Seller_0052,Pune,Maharashtra,2022-11-10
+53,Seller_0053,Jaipur,Rajasthan,2023-05-31
+54,Seller_0054,Delhi,Delhi,2021-05-10
+55,Seller_0055,Indore,Madhya Pradesh,2021-05-04
+56,Seller_0056,Delhi,Delhi,2021-05-29
+57,Seller_0057,Hyderabad,Telangana,2022-04-09
+58,Seller_0058,Bengaluru,Karnataka,2021-12-14
+59,Seller_0059,Patna,Bihar,2023-05-21
+60,Seller_0060,Bengaluru,Karnataka,2022-09-26
+61,Seller_0061,Bhopal,Madhya Pradesh,2022-06-11
+62,Seller_0062,Kochi,Kerala,2023-03-09
+63,Seller_0063,Kochi,Kerala,2022-09-20
+64,Seller_0064,Lucknow,Uttar Pradesh,2022-12-23
+65,Seller_0065,Patna,Bihar,2021-04-14
+66,Seller_0066,Kolkata,West Bengal,2022-06-17
+67,Seller_0067,Ahmedabad,Gujarat,2023-04-20
+68,Seller_0068,Chennai,Tamil Nadu,2023-03-15
+69,Seller_0069,Nagpur,Maharashtra,2023-01-25
+70,Seller_0070,Kochi,Kerala,2022-05-22
+71,Seller_0071,Kolkata,West Bengal,2021-08-11
+72,Seller_0072,Bhopal,Madhya Pradesh,2021-10-10
+73,Seller_0073,Bhopal,Madhya Pradesh,2023-06-08
+74,Seller_0074,Kochi,Kerala,2023-01-28
+75,Seller_0075,Gurgaon,Haryana,2022-03-31
+76,Seller_0076,Lucknow,Uttar Pradesh,2022-11-21
+77,Seller_0077,Indore,Madhya Pradesh,2022-10-27
+78,Seller_0078,Delhi,Delhi,2022-10-13
+79,Seller_0079,Mumbai,Maharashtra,2022-09-07
+80,Seller_0080,Hyderabad,Telangana,2023-06-16
+81,Seller_0081,Lucknow,Uttar Pradesh,2022-07-23
+82,Seller_0082,Ahmedabad,Gujarat,2022-07-07
+83,Seller_0083,Delhi,Delhi,2022-12-29
+84,Seller_0084,Ahmedabad,Gujarat,2021-12-31
+85,Seller_0085,Hyderabad,Telangana,2021-03-22
+86,Seller_0086,Nagpur,Maharashtra,2021-03-02
+87,Seller_0087,Ahmedabad,Gujarat,2022-07-09
+88,Seller_0088,Delhi,Delhi,2022-04-14
+89,Seller_0089,Mumbai,Maharashtra,2022-03-12
+90,Seller_0090,Surat,Gujarat,2023-05-24
+91,Seller_0091,Kochi,Kerala,2023-05-16
+92,Seller_0092,Kolkata,West Bengal,2022-01-04
+93,Seller_0093,Nagpur,Maharashtra,2021-04-02
+94,Seller_0094,Gurgaon,Haryana,2021-05-09
+95,Seller_0095,Surat,Gujarat,2022-06-24
+96,Seller_0096,Hyderabad,Telangana,2023-04-24
+97,Seller_0097,Bhubaneswar,Odisha,2021-04-12
+98,Seller_0098,Ahmedabad,Gujarat,2022-08-24
+99,Seller_0099,Mumbai,Maharashtra,2023-04-06
+100,Seller_0100,Hyderabad,Telangana,2022-12-23
+101,Seller_0101,Patna,Bihar,2023-05-28
+102,Seller_0102,Bhopal,Madhya Pradesh,2022-04-08
+103,Seller_0103,Ahmedabad,Gujarat,2023-03-29
+104,Seller_0104,Mumbai,Maharashtra,2021-06-22
+105,Seller_0105,Hyderabad,Telangana,2022-10-26
+106,Seller_0106,Bhubaneswar,Odisha,2022-02-05
+107,Seller_0107,Chennai,Tamil Nadu,2023-01-08
+108,Seller_0108,Hyderabad,Telangana,2023-04-18
+109,Seller_0109,Kolkata,West Bengal,2022-09-23
+110,Seller_0110,Delhi,Delhi,2022-07-09
+111,Seller_0111,Indore,Madhya Pradesh,2023-04-01
+112,Seller_0112,Nagpur,Maharashtra,2023-02-04
+113,Seller_0113,Patna,Bihar,2022-02-02
+114,Seller_0114,Kolkata,West Bengal,2023-01-23
+115,Seller_0115,Indore,Madhya Pradesh,2021-08-15
+116,Seller_0116,Chennai,Tamil Nadu,2022-04-17
+117,Seller_0117,Pune,Maharashtra,2022-06-12
+118,Seller_0118,Kolkata,West Bengal,2023-02-19
+119,Seller_0119,Bhopal,Madhya Pradesh,2022-05-28
+120,Seller_0120,Hyderabad,Telangana,2021-09-01
+121,Seller_0121,Hyderabad,Telangana,2022-03-31
+122,Seller_0122,Bhubaneswar,Odisha,2021-10-26
+123,Seller_0123,Patna,Bihar,2023-02-23
+124,Seller_0124,Bhubaneswar,Odisha,2021-09-02
+125,Seller_0125,Ahmedabad,Gujarat,2022-03-16
+126,Seller_0126,Jaipur,Rajasthan,2021-02-09
+127,Seller_0127,Bengaluru,Karnataka,2023-01-07
+128,Seller_0128,Bengaluru,Karnataka,2023-02-12
+129,Seller_0129,Kochi,Kerala,2021-08-31
+130,Seller_0130,Bhopal,Madhya Pradesh,2021-05-15
+131,Seller_0131,Indore,Madhya Pradesh,2022-10-12
+132,Seller_0132,Bhopal,Madhya Pradesh,2023-03-30
+133,Seller_0133,Bengaluru,Karnataka,2021-12-17
+134,Seller_0134,Nagpur,Maharashtra,2022-04-05
+135,Seller_0135,Gurgaon,Haryana,2021-01-20
+136,Seller_0136,Surat,Gujarat,2022-02-01
+137,Seller_0137,Patna,Bihar,2021-11-12
+138,Seller_0138,Bhubaneswar,Odisha,2021-01-27
+139,Seller_0139,Patna,Bihar,2023-03-11
+140,Seller_0140,Jaipur,Rajasthan,2023-04-28
+141,Seller_0141,Bhubaneswar,Odisha,2021-09-13
+142,Seller_0142,Surat,Gujarat,2022-05-27
+143,Seller_0143,Bengaluru,Karnataka,2021-07-31
+144,Seller_0144,Delhi,Delhi,2021-12-30
+145,Seller_0145,Delhi,Delhi,2022-10-14
+146,Seller_0146,Hyderabad,Telangana,2022-01-31
+147,Seller_0147,Jaipur,Rajasthan,2021-01-08
+148,Seller_0148,Chennai,Tamil Nadu,2021-03-31
+149,Seller_0149,Surat,Gujarat,2021-11-20
+150,Seller_0150,Kolkata,West Bengal,2023-03-26
+151,Seller_0151,Kolkata,West Bengal,2022-07-02
+152,Seller_0152,Nagpur,Maharashtra,2023-03-26
+153,Seller_0153,Hyderabad,Telangana,2021-03-27
+154,Seller_0154,Delhi,Delhi,2022-12-23
+155,Seller_0155,Ahmedabad,Gujarat,2022-01-01
+156,Seller_0156,Indore,Madhya Pradesh,2021-04-28
+157,Seller_0157,Chennai,Tamil Nadu,2022-06-23
+158,Seller_0158,Patna,Bihar,2023-01-18
+159,Seller_0159,Mumbai,Maharashtra,2022-10-24
+160,Seller_0160,Indore,Madhya Pradesh,2021-02-18
+161,Seller_0161,Patna,Bihar,2021-06-16
+162,Seller_0162,Bengaluru,Karnataka,2021-06-05
+163,Seller_0163,Bhopal,Madhya Pradesh,2022-08-20
+164,Seller_0164,Kolkata,West Bengal,2022-12-28
+165,Seller_0165,Jaipur,Rajasthan,2023-06-04
+166,Seller_0166,Kochi,Kerala,2022-11-29
+167,Seller_0167,Mumbai,Maharashtra,2023-03-15
+168,Seller_0168,Kochi,Kerala,2022-03-09
+169,Seller_0169,Delhi,Delhi,2022-09-04
+170,Seller_0170,Surat,Gujarat,2022-12-18
+171,Seller_0171,Delhi,Delhi,2022-02-02
+172,Seller_0172,Jaipur,Rajasthan,2023-05-27
+173,Seller_0173,Hyderabad,Telangana,2021-05-15
+174,Seller_0174,Surat,Gujarat,2021-07-21
+175,Seller_0175,Patna,Bihar,2021-08-13
+176,Seller_0176,Jaipur,Rajasthan,2022-11-25
+177,Seller_0177,Nagpur,Maharashtra,2023-03-17
+178,Seller_0178,Delhi,Delhi,2022-09-08
+179,Seller_0179,Bhopal,Madhya Pradesh,2021-07-02
+180,Seller_0180,Kochi,Kerala,2021-08-03
+181,Seller_0181,Chennai,Tamil Nadu,2021-08-13
+182,Seller_0182,Bhopal,Madhya Pradesh,2022-04-29
+183,Seller_0183,Indore,Madhya Pradesh,2021-02-13
+184,Seller_0184,Nagpur,Maharashtra,2021-02-01
+185,Seller_0185,Gurgaon,Haryana,2022-12-24
+186,Seller_0186,Ahmedabad,Gujarat,2022-12-21
+187,Seller_0187,Kochi,Kerala,2022-09-24
+188,Seller_0188,Lucknow,Uttar Pradesh,2021-10-09
+189,Seller_0189,Hyderabad,Telangana,2021-06-30
+190,Seller_0190,Gurgaon,Haryana,2022-03-25
+191,Seller_0191,Bengaluru,Karnataka,2022-12-12
+192,Seller_0192,Bhopal,Madhya Pradesh,2022-12-23
+193,Seller_0193,Patna,Bihar,2022-07-01
+194,Seller_0194,Delhi,Delhi,2021-06-06
+195,Seller_0195,Kochi,Kerala,2022-07-13
+196,Seller_0196,Chennai,Tamil Nadu,2021-10-09
+197,Seller_0197,Hyderabad,Telangana,2023-06-17
+198,Seller_0198,Pune,Maharashtra,2022-10-23
+199,Seller_0199,Chennai,Tamil Nadu,2023-06-11
+200,Seller_0200,Bhopal,Madhya Pradesh,2021-11-18
+201,Seller_0201,Surat,Gujarat,2022-03-27
+202,Seller_0202,Kochi,Kerala,2023-01-12
+203,Seller_0203,Gurgaon,Haryana,2022-05-03
+204,Seller_0204,Ahmedabad,Gujarat,2023-05-03
+205,Seller_0205,Hyderabad,Telangana,2023-03-10
+206,Seller_0206,Bhopal,Madhya Pradesh,2021-02-24
+207,Seller_0207,Indore,Madhya Pradesh,2021-05-07
+208,Seller_0208,Surat,Gujarat,2021-09-04
+209,Seller_0209,Jaipur,Rajasthan,2022-02-06
+210,Seller_0210,Lucknow,Uttar Pradesh,2021-05-02
+211,Seller_0211,Bengaluru,Karnataka,2022-05-09
+212,Seller_0212,Nagpur,Maharashtra,2022-11-03
+213,Seller_0213,Jaipur,Rajasthan,2021-03-04
+214,Seller_0214,Indore,Madhya Pradesh,2021-01-12
+215,Seller_0215,Chennai,Tamil Nadu,2021-01-01
+216,Seller_0216,Jaipur,Rajasthan,2022-07-31
+217,Seller_0217,Patna,Bihar,2022-12-04
+218,Seller_0218,Kochi,Kerala,2022-05-21
+219,Seller_0219,Bhubaneswar,Odisha,2023-01-29
+220,Seller_0220,Jaipur,Rajasthan,2021-09-30
+221,Seller_0221,Nagpur,Maharashtra,2022-06-03
+222,Seller_0222,Pune,Maharashtra,2021-07-17
+223,Seller_0223,Patna,Bihar,2022-04-21
+224,Seller_0224,Chennai,Tamil Nadu,2022-10-27
+225,Seller_0225,Jaipur,Rajasthan,2021-12-19
+226,Seller_0226,Kolkata,West Bengal,2021-12-01
+227,Seller_0227,Jaipur,Rajasthan,2022-06-04
+228,Seller_0228,Patna,Bihar,2023-03-21
+229,Seller_0229,Chennai,Tamil Nadu,2023-05-24
+230,Seller_0230,Kolkata,West Bengal,2021-01-13
+231,Seller_0231,Kolkata,West Bengal,2022-09-12
+232,Seller_0232,Kolkata,West Bengal,2021-03-06
+233,Seller_0233,Indore,Madhya Pradesh,2021-08-13
+234,Seller_0234,Bengaluru,Karnataka,2021-09-23
+235,Seller_0235,Mumbai,Maharashtra,2021-09-07
+236,Seller_0236,Bhopal,Madhya Pradesh,2021-09-12
+237,Seller_0237,Nagpur,Maharashtra,2022-09-14
+238,Seller_0238,Patna,Bihar,2023-05-29
+239,Seller_0239,Ahmedabad,Gujarat,2021-12-04
+240,Seller_0240,Pune,Maharashtra,2022-12-26
+241,Seller_0241,Surat,Gujarat,2022-10-16
+242,Seller_0242,Surat,Gujarat,2021-02-03
+243,Seller_0243,Kochi,Kerala,2021-03-08
+244,Seller_0244,Surat,Gujarat,2021-02-26
+245,Seller_0245,Lucknow,Uttar Pradesh,2021-08-31
+246,Seller_0246,Pune,Maharashtra,2021-09-16
+247,Seller_0247,Bhopal,Madhya Pradesh,2021-12-16
+248,Seller_0248,Patna,Bihar,2021-02-18
+249,Seller_0249,Hyderabad,Telangana,2022-04-09
+250,Seller_0250,Indore,Madhya Pradesh,2021-03-09
+251,Seller_0251,Kolkata,West Bengal,2022-02-14
+252,Seller_0252,Chennai,Tamil Nadu,2022-07-05
+253,Seller_0253,Mumbai,Maharashtra,2022-08-19
+254,Seller_0254,Surat,Gujarat,2022-09-05
+255,Seller_0255,Jaipur,Rajasthan,2021-06-29
+256,Seller_0256,Surat,Gujarat,2023-05-27
+257,Seller_0257,Lucknow,Uttar Pradesh,2022-02-01
+258,Seller_0258,Kolkata,West Bengal,2023-04-17
+259,Seller_0259,Gurgaon,Haryana,2021-01-27
+260,Seller_0260,Hyderabad,Telangana,2022-01-22
+261,Seller_0261,Bengaluru,Karnataka,2022-11-28
+262,Seller_0262,Bhopal,Madhya Pradesh,2021-05-17
+263,Seller_0263,Gurgaon,Haryana,2021-11-23
+264,Seller_0264,Surat,Gujarat,2022-10-14
+265,Seller_0265,Indore,Madhya Pradesh,2021-03-28
+266,Seller_0266,Kochi,Kerala,2023-05-17
+267,Seller_0267,Surat,Gujarat,2022-03-09
+268,Seller_0268,Mumbai,Maharashtra,2021-01-21
+269,Seller_0269,Nagpur,Maharashtra,2023-01-08
+270,Seller_0270,Hyderabad,Telangana,2022-08-26
+271,Seller_0271,Lucknow,Uttar Pradesh,2021-06-30
+272,Seller_0272,Bhubaneswar,Odisha,2021-07-04
+273,Seller_0273,Bhopal,Madhya Pradesh,2021-12-18
+274,Seller_0274,Bhubaneswar,Odisha,2023-03-15
+275,Seller_0275,Jaipur,Rajasthan,2021-02-28
+276,Seller_0276,Delhi,Delhi,2022-12-08
+277,Seller_0277,Bhubaneswar,Odisha,2021-04-27
+278,Seller_0278,Hyderabad,Telangana,2023-03-09
+279,Seller_0279,Pune,Maharashtra,2021-06-03
+280,Seller_0280,Bhubaneswar,Odisha,2022-04-01
+281,Seller_0281,Bhopal,Madhya Pradesh,2022-05-07
+282,Seller_0282,Ahmedabad,Gujarat,2021-01-16
+283,Seller_0283,Mumbai,Maharashtra,2022-08-02
+284,Seller_0284,Jaipur,Rajasthan,2021-06-20
+285,Seller_0285,Indore,Madhya Pradesh,2022-10-30
+286,Seller_0286,Gurgaon,Haryana,2021-11-19
+287,Seller_0287,Indore,Madhya Pradesh,2021-09-18
+288,Seller_0288,Kochi,Kerala,2022-06-12
+289,Seller_0289,Ahmedabad,Gujarat,2022-05-22
+290,Seller_0290,Pune,Maharashtra,2021-06-13
+291,Seller_0291,Chennai,Tamil Nadu,2023-06-02
+292,Seller_0292,Bhopal,Madhya Pradesh,2022-09-06
+293,Seller_0293,Lucknow,Uttar Pradesh,2021-02-23
+294,Seller_0294,Nagpur,Maharashtra,2021-01-11
+295,Seller_0295,Gurgaon,Haryana,2023-06-08
+296,Seller_0296,Kochi,Kerala,2023-03-29
+297,Seller_0297,Kochi,Kerala,2022-05-10
+298,Seller_0298,Surat,Gujarat,2023-04-21
+299,Seller_0299,Ahmedabad,Gujarat,2022-10-20
+300,Seller_0300,Mumbai,Maharashtra,2022-07-16
+301,Seller_0301,Bhopal,Madhya Pradesh,2021-11-05
+302,Seller_0302,Lucknow,Uttar Pradesh,2021-03-13
+303,Seller_0303,Gurgaon,Haryana,2021-07-15
+304,Seller_0304,Kochi,Kerala,2022-04-26
+305,Seller_0305,Bhopal,Madhya Pradesh,2022-08-15
+306,Seller_0306,Lucknow,Uttar Pradesh,2022-04-03
+307,Seller_0307,Kochi,Kerala,2021-04-21
+308,Seller_0308,Nagpur,Maharashtra,2023-03-03
+309,Seller_0309,Kochi,Kerala,2022-12-23
+310,Seller_0310,Hyderabad,Telangana,2021-07-21
+311,Seller_0311,Kochi,Kerala,2023-02-14
+312,Seller_0312,Bengaluru,Karnataka,2021-07-24
+313,Seller_0313,Mumbai,Maharashtra,2022-11-29
+314,Seller_0314,Patna,Bihar,2022-01-10
+315,Seller_0315,Nagpur,Maharashtra,2022-10-01
+316,Seller_0316,Lucknow,Uttar Pradesh,2023-02-17
+317,Seller_0317,Hyderabad,Telangana,2022-02-14
+318,Seller_0318,Jaipur,Rajasthan,2021-09-03
+319,Seller_0319,Gurgaon,Haryana,2021-12-15
+320,Seller_0320,Nagpur,Maharashtra,2022-10-17
+321,Seller_0321,Patna,Bihar,2022-05-30
+322,Seller_0322,Gurgaon,Haryana,2021-12-20
+323,Seller_0323,Jaipur,Rajasthan,2021-08-05
+324,Seller_0324,Pune,Maharashtra,2022-10-03
+325,Seller_0325,Kochi,Kerala,2021-08-31
+326,Seller_0326,Surat,Gujarat,2022-09-28
+327,Seller_0327,Kochi,Kerala,2022-02-01
+328,Seller_0328,Nagpur,Maharashtra,2021-01-20
+329,Seller_0329,Ahmedabad,Gujarat,2022-11-20
+330,Seller_0330,Bhubaneswar,Odisha,2022-08-13
+331,Seller_0331,Chennai,Tamil Nadu,2022-05-09
+332,Seller_0332,Chennai,Tamil Nadu,2021-04-02
+333,Seller_0333,Chennai,Tamil Nadu,2023-04-12
+334,Seller_0334,Bhubaneswar,Odisha,2022-01-06
+335,Seller_0335,Bengaluru,Karnataka,2022-02-10
+336,Seller_0336,Chennai,Tamil Nadu,2022-04-05
+337,Seller_0337,Patna,Bihar,2023-01-21
+338,Seller_0338,Nagpur,Maharashtra,2022-11-15
+339,Seller_0339,Bhopal,Madhya Pradesh,2023-05-28
+340,Seller_0340,Mumbai,Maharashtra,2021-12-04
+341,Seller_0341,Lucknow,Uttar Pradesh,2021-11-08
+342,Seller_0342,Lucknow,Uttar Pradesh,2022-08-04
+343,Seller_0343,Lucknow,Uttar Pradesh,2021-02-24
+344,Seller_0344,Hyderabad,Telangana,2022-07-13
+345,Seller_0345,Kochi,Kerala,2021-01-25
+346,Seller_0346,Surat,Gujarat,2023-06-05
+347,Seller_0347,Bengaluru,Karnataka,2023-05-24
+348,Seller_0348,Chennai,Tamil Nadu,2023-06-07
+349,Seller_0349,Pune,Maharashtra,2022-10-08
+350,Seller_0350,Pune,Maharashtra,2023-02-02
+351,Seller_0351,Bhopal,Madhya Pradesh,2021-04-01
+352,Seller_0352,Surat,Gujarat,2023-03-02
+353,Seller_0353,Jaipur,Rajasthan,2022-01-16
+354,Seller_0354,Bengaluru,Karnataka,2022-02-22
+355,Seller_0355,Hyderabad,Telangana,2021-12-05
+356,Seller_0356,Surat,Gujarat,2022-04-19
+357,Seller_0357,Patna,Bihar,2022-11-04
+358,Seller_0358,Kolkata,West Bengal,2021-05-31
+359,Seller_0359,Ahmedabad,Gujarat,2022-07-04
+360,Seller_0360,Gurgaon,Haryana,2021-10-25
+361,Seller_0361,Gurgaon,Haryana,2022-11-16
+362,Seller_0362,Bhubaneswar,Odisha,2022-08-07
+363,Seller_0363,Nagpur,Maharashtra,2022-12-26
+364,Seller_0364,Jaipur,Rajasthan,2022-11-19
+365,Seller_0365,Kolkata,West Bengal,2021-10-06
+366,Seller_0366,Indore,Madhya Pradesh,2021-02-10
+367,Seller_0367,Pune,Maharashtra,2021-02-17
+368,Seller_0368,Ahmedabad,Gujarat,2022-07-14
+369,Seller_0369,Chennai,Tamil Nadu,2021-07-16
+370,Seller_0370,Ahmedabad,Gujarat,2022-02-12
+371,Seller_0371,Mumbai,Maharashtra,2022-12-29
+372,Seller_0372,Kolkata,West Bengal,2021-02-09
+373,Seller_0373,Lucknow,Uttar Pradesh,2023-05-14
+374,Seller_0374,Lucknow,Uttar Pradesh,2023-02-18
+375,Seller_0375,Chennai,Tamil Nadu,2021-01-01
+376,Seller_0376,Bhopal,Madhya Pradesh,2023-03-26
+377,Seller_0377,Bhubaneswar,Odisha,2022-10-01
+378,Seller_0378,Kochi,Kerala,2021-09-14
+379,Seller_0379,Nagpur,Maharashtra,2022-11-05
+380,Seller_0380,Bhubaneswar,Odisha,2021-11-07
+381,Seller_0381,Delhi,Delhi,2021-07-11
+382,Seller_0382,Mumbai,Maharashtra,2022-02-08
+383,Seller_0383,Hyderabad,Telangana,2021-09-09
+384,Seller_0384,Kolkata,West Bengal,2022-12-07
+385,Seller_0385,Bhubaneswar,Odisha,2022-06-18
+386,Seller_0386,Kochi,Kerala,2021-09-23
+387,Seller_0387,Chennai,Tamil Nadu,2021-03-20
+388,Seller_0388,Kochi,Kerala,2023-03-27
+389,Seller_0389,Patna,Bihar,2023-03-28
+390,Seller_0390,Kochi,Kerala,2021-09-27
+391,Seller_0391,Gurgaon,Haryana,2021-01-10
+392,Seller_0392,Mumbai,Maharashtra,2022-07-10
+393,Seller_0393,Gurgaon,Haryana,2021-06-02
+394,Seller_0394,Gurgaon,Haryana,2023-06-16
+395,Seller_0395,Bhubaneswar,Odisha,2023-01-30
+396,Seller_0396,Patna,Bihar,2022-02-09
+397,Seller_0397,Patna,Bihar,2022-02-02
+398,Seller_0398,Hyderabad,Telangana,2022-12-17
+399,Seller_0399,Lucknow,Uttar Pradesh,2023-05-23
+400,Seller_0400,Patna,Bihar,2021-10-31
+401,Seller_0401,Kochi,Kerala,2021-01-25
+402,Seller_0402,Bhubaneswar,Odisha,2021-12-05
+403,Seller_0403,Kolkata,West Bengal,2022-07-06
+404,Seller_0404,Ahmedabad,Gujarat,2021-02-22
+405,Seller_0405,Ahmedabad,Gujarat,2022-09-26
+406,Seller_0406,Mumbai,Maharashtra,2021-01-30
+407,Seller_0407,Mumbai,Maharashtra,2021-04-09
+408,Seller_0408,Kochi,Kerala,2023-03-16
+409,Seller_0409,Kochi,Kerala,2022-02-23
+410,Seller_0410,Mumbai,Maharashtra,2021-12-05
+411,Seller_0411,Delhi,Delhi,2022-03-28
+412,Seller_0412,Bhubaneswar,Odisha,2021-09-16
+413,Seller_0413,Lucknow,Uttar Pradesh,2022-09-28
+414,Seller_0414,Pune,Maharashtra,2022-05-10
+415,Seller_0415,Pune,Maharashtra,2021-03-25
+416,Seller_0416,Pune,Maharashtra,2021-10-17
+417,Seller_0417,Bhubaneswar,Odisha,2021-11-13
+418,Seller_0418,Patna,Bihar,2021-06-02
+419,Seller_0419,Pune,Maharashtra,2022-03-27
+420,Seller_0420,Lucknow,Uttar Pradesh,2021-05-16
+421,Seller_0421,Gurgaon,Haryana,2023-05-16
+422,Seller_0422,Bengaluru,Karnataka,2022-04-03
+423,Seller_0423,Mumbai,Maharashtra,2022-08-23
+424,Seller_0424,Surat,Gujarat,2022-11-23
+425,Seller_0425,Bhopal,Madhya Pradesh,2023-06-16
+426,Seller_0426,Delhi,Delhi,2023-01-14
+427,Seller_0427,Jaipur,Rajasthan,2021-01-07
+428,Seller_0428,Delhi,Delhi,2022-01-07
+429,Seller_0429,Indore,Madhya Pradesh,2023-03-12
+430,Seller_0430,Lucknow,Uttar Pradesh,2021-11-26
+431,Seller_0431,Kochi,Kerala,2023-01-10
+432,Seller_0432,Kochi,Kerala,2021-07-02
+433,Seller_0433,Kochi,Kerala,2021-01-01
+434,Seller_0434,Kochi,Kerala,2022-11-04
+435,Seller_0435,Pune,Maharashtra,2022-09-21
+436,Seller_0436,Ahmedabad,Gujarat,2022-10-09
+437,Seller_0437,Mumbai,Maharashtra,2022-10-09
+438,Seller_0438,Gurgaon,Haryana,2023-02-04
+439,Seller_0439,Kolkata,West Bengal,2022-07-27
+440,Seller_0440,Hyderabad,Telangana,2023-05-07
+441,Seller_0441,Gurgaon,Haryana,2021-07-27
+442,Seller_0442,Bhubaneswar,Odisha,2022-01-12
+443,Seller_0443,Gurgaon,Haryana,2022-02-10
+444,Seller_0444,Jaipur,Rajasthan,2021-08-17
+445,Seller_0445,Kochi,Kerala,2021-03-31
+446,Seller_0446,Kochi,Kerala,2022-07-17
+447,Seller_0447,Jaipur,Rajasthan,2023-04-20
+448,Seller_0448,Gurgaon,Haryana,2021-12-11
+449,Seller_0449,Kochi,Kerala,2022-10-15
+450,Seller_0450,Mumbai,Maharashtra,2022-04-04
+451,Seller_0451,Kolkata,West Bengal,2023-04-21
+452,Seller_0452,Chennai,Tamil Nadu,2022-07-26
+453,Seller_0453,Pune,Maharashtra,2021-06-28
+454,Seller_0454,Gurgaon,Haryana,2023-03-28
+455,Seller_0455,Nagpur,Maharashtra,2022-04-03
+456,Seller_0456,Lucknow,Uttar Pradesh,2023-02-16
+457,Seller_0457,Mumbai,Maharashtra,2021-09-05
+458,Seller_0458,Pune,Maharashtra,2022-03-05
+459,Seller_0459,Delhi,Delhi,2022-06-24
+460,Seller_0460,Jaipur,Rajasthan,2022-06-24
+461,Seller_0461,Surat,Gujarat,2022-07-22
+462,Seller_0462,Ahmedabad,Gujarat,2021-06-28
+463,Seller_0463,Mumbai,Maharashtra,2023-05-13
+464,Seller_0464,Bengaluru,Karnataka,2022-05-28
+465,Seller_0465,Bhubaneswar,Odisha,2021-12-07
+466,Seller_0466,Kolkata,West Bengal,2022-10-10
+467,Seller_0467,Indore,Madhya Pradesh,2023-01-29
+468,Seller_0468,Patna,Bihar,2021-09-06
+469,Seller_0469,Kolkata,West Bengal,2023-02-25
+470,Seller_0470,Ahmedabad,Gujarat,2021-10-03
+471,Seller_0471,Patna,Bihar,2022-02-25
+472,Seller_0472,Pune,Maharashtra,2023-05-31
+473,Seller_0473,Indore,Madhya Pradesh,2021-08-18
+474,Seller_0474,Lucknow,Uttar Pradesh,2022-12-01
+475,Seller_0475,Delhi,Delhi,2022-01-05
+476,Seller_0476,Bhopal,Madhya Pradesh,2022-06-28
+477,Seller_0477,Ahmedabad,Gujarat,2022-11-24
+478,Seller_0478,Mumbai,Maharashtra,2023-01-25
+479,Seller_0479,Kochi,Kerala,2022-09-22
+480,Seller_0480,Nagpur,Maharashtra,2021-07-04
+481,Seller_0481,Gurgaon,Haryana,2023-01-29
+482,Seller_0482,Jaipur,Rajasthan,2022-10-21
+483,Seller_0483,Ahmedabad,Gujarat,2023-04-21
+484,Seller_0484,Indore,Madhya Pradesh,2021-08-23
+485,Seller_0485,Lucknow,Uttar Pradesh,2022-06-07
+486,Seller_0486,Lucknow,Uttar Pradesh,2021-07-03
+487,Seller_0487,Pune,Maharashtra,2022-03-09
+488,Seller_0488,Patna,Bihar,2023-03-28
+489,Seller_0489,Surat,Gujarat,2021-03-21
+490,Seller_0490,Indore,Madhya Pradesh,2021-11-11
+491,Seller_0491,Kolkata,West Bengal,2021-12-23
+492,Seller_0492,Bhopal,Madhya Pradesh,2022-09-25
+493,Seller_0493,Bhubaneswar,Odisha,2022-01-20
+494,Seller_0494,Bhubaneswar,Odisha,2022-12-25
+495,Seller_0495,Kolkata,West Bengal,2023-02-13
+496,Seller_0496,Jaipur,Rajasthan,2021-09-15
+497,Seller_0497,Mumbai,Maharashtra,2023-04-14
+498,Seller_0498,Bengaluru,Karnataka,2021-11-24
+499,Seller_0499,Gurgaon,Haryana,2022-05-30
+500,Seller_0500,Patna,Bihar,2022-03-31
