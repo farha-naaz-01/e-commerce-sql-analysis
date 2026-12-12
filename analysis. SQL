@@ -1,0 +1,116 @@
+/* =====================================================================
+   E-COMMERCE SALES ANALYSIS USING SQL (PostgreSQL)
+   Dataset : 8 tables - customers, sellers, categories, products,
+             orders, order_items, payments, reviews
+   Period  : Jan 2023 - Dec 2024
+   ===================================================================== */
+
+-- 1. CREATE TABLES
+CREATE TABLE customers (customer_id INT PRIMARY KEY, customer_name VARCHAR(100), gender VARCHAR(10), city VARCHAR(50), state VARCHAR(50), region VARCHAR(20), signup_date DATE, email VARCHAR(100));
+CREATE TABLE sellers (seller_id INT PRIMARY KEY, seller_name VARCHAR(50), city VARCHAR(50), state VARCHAR(50), joined_date DATE);
+CREATE TABLE categories (category_id INT PRIMARY KEY, category_name VARCHAR(50), parent_group VARCHAR(30));
+CREATE TABLE products (product_id INT PRIMARY KEY, product_name VARCHAR(100), category_id INT REFERENCES categories, seller_id INT REFERENCES sellers, price NUMERIC(10,2), cost_price NUMERIC(10,2));
+CREATE TABLE orders (order_id INT PRIMARY KEY, customer_id INT REFERENCES customers, order_date TIMESTAMP, order_status VARCHAR(20), shipped_date DATE, delivered_date DATE, promised_date DATE);
+CREATE TABLE order_items (order_item_id INT PRIMARY KEY, order_id INT REFERENCES orders, product_id INT REFERENCES products, quantity INT, discount_pct INT, unit_price NUMERIC(10,2), item_total NUMERIC(12,2), shipping_fee NUMERIC(8,2));
+CREATE TABLE payments (payment_id INT PRIMARY KEY, order_id INT REFERENCES orders, payment_method VARCHAR(30), payment_amount NUMERIC(12,2), payment_status VARCHAR(20), payment_date DATE);
+CREATE TABLE reviews (review_id INT PRIMARY KEY, order_id INT REFERENCES orders, customer_id INT REFERENCES customers, rating INT, review_date DATE, review_comment VARCHAR(100));
+
+-- 2. ROW COUNT CHECK
+SELECT 'customers' AS tbl, COUNT(*) FROM customers UNION ALL
+SELECT 'sellers', COUNT(*) FROM sellers UNION ALL
+SELECT 'categories', COUNT(*) FROM categories UNION ALL
+SELECT 'products', COUNT(*) FROM products UNION ALL
+SELECT 'orders', COUNT(*) FROM orders UNION ALL
+SELECT 'order_items', COUNT(*) FROM order_items UNION ALL
+SELECT 'payments', COUNT(*) FROM payments UNION ALL
+SELECT 'reviews', COUNT(*) FROM reviews;
+-- Finding: 50000 / 500 / 12 / 5000 / 120000 / 192445 / 120000 / 72304
+
+-- 3. JOIN ALL TABLES INTO ecommerce_full
+DROP TABLE IF EXISTS ecommerce_full;
+CREATE TABLE ecommerce_full AS
+SELECT o.order_id, o.order_date, o.order_status,
+       o.shipped_date, o.delivered_date, o.promised_date,
+       c.customer_id, c.customer_name, c.gender, c.city, c.state, c.region,
+       p.product_id, p.product_name, cat.category_name,
+       s.seller_id, s.seller_name,
+       oi.order_item_id, oi.quantity, oi.unit_price,
+       oi.discount_pct, oi.item_total, oi.shipping_fee,
+       (oi.item_total - oi.quantity * p.cost_price) AS profit,
+       pay.payment_method, pay.payment_status,
+       r.rating
+FROM orders o
+JOIN customers c    ON o.customer_id = c.customer_id
+JOIN order_items oi ON o.order_id    = oi.order_id
+JOIN products p     ON oi.product_id = p.product_id
+JOIN categories cat ON p.category_id = cat.category_id
+JOIN sellers s      ON p.seller_id   = s.seller_id
+JOIN payments pay   ON o.order_id    = pay.order_id
+LEFT JOIN reviews r ON o.order_id    = r.order_id;
+-- Result: 192445 rows
+
+-- 4. CLEAN TABLE - Delivered only
+DROP TABLE IF EXISTS sales_clean;
+CREATE TABLE sales_clean AS
+SELECT *, DATE_TRUNC('month', order_date)::date AS order_month
+FROM ecommerce_full
+WHERE order_status = 'Delivered';
+-- Result: 165779 rows
+
+-- 5. BUSINESS ANALYSIS
+
+-- 5.1 KPI summary
+SELECT ROUND(SUM(item_total)) AS total_revenue,
+       ROUND(SUM(profit)) AS total_profit,
+       ROUND(100.0 * SUM(profit) / SUM(item_total), 1) AS margin_pct,
+       COUNT(DISTINCT order_id) AS orders,
+       COUNT(DISTINCT customer_id) AS customers,
+       ROUND(SUM(item_total) / COUNT(DISTINCT order_id)) AS avg_order_value
+FROM sales_clean;
+-- Insight: Total Revenue 690,462,853, Total Profit 164,341,959, Margin 23.8%, Orders 103,291, Customers 41,077, Avg Order Value 6,684.64. Business is profitable.
+
+-- 5.2 Monthly revenue and profit
+SELECT order_month, ROUND(SUM(item_total)) AS revenue, ROUND(SUM(profit)) AS profit, COUNT(DISTINCT order_id) AS orders FROM sales_clean GROUP BY order_month ORDER BY order_month;
+-- Insight: Monthly revenue 26,808,637 to 30,786,888. Highest Jan 2024 - 30,786,888. Lowest Feb 2023 - 26,808,637. Revenue is stable.
+
+-- 5.3 Month-over-month growth
+WITH monthly AS (SELECT order_month, SUM(item_total) AS revenue FROM sales_clean GROUP BY order_month)
+SELECT order_month, ROUND(revenue) AS revenue, ROUND(100.0 * (revenue - LAG(revenue) OVER (ORDER BY order_month)) / LAG(revenue) OVER (ORDER BY order_month), 1) AS mom_growth_pct FROM monthly ORDER BY order_month;
+-- Insight: Growth volatile. Best May 2023 +10.7%. Worst Feb 2024 -10.7%.
+
+-- 5.4 Category-wise
+SELECT category_name, ROUND(SUM(item_total)) AS revenue, ROUND(SUM(profit)) AS profit, ROUND(100.0 * SUM(profit) / SUM(item_total), 1) AS margin_pct FROM sales_clean GROUP BY category_name ORDER BY revenue DESC;
+-- Insight: Mobiles biggest 266,601,875 (~38.6%). Toys highest margin 24.8%, Beauty lowest 22.6%.
+
+-- 5.5 Region-wise
+SELECT region, ROUND(SUM(item_total)) AS revenue, COUNT(DISTINCT customer_id) AS customers FROM sales_clean GROUP BY region ORDER BY revenue DESC;
+-- Insight: West 153,665,678, South 153,597,936, North 153,047,685 almost equal. East and Central behind.
+
+-- 5.6 Top 10 customers
+SELECT customer_id, customer_name, city, COUNT(DISTINCT order_id) AS orders, ROUND(SUM(item_total)) AS total_spent FROM sales_clean GROUP BY customer_id, customer_name, city ORDER BY total_spent DESC LIMIT 10;
+-- Insight: Top 10 together spent 4,333,680. Top customer 4500 spent 646,627 in 103 orders.
+
+-- 5.7 New vs Repeat
+WITH cust_orders AS (SELECT customer_id, COUNT(DISTINCT order_id) AS orders FROM sales_clean GROUP BY customer_id)
+SELECT CASE WHEN orders = 1 THEN 'New (1 order)' ELSE 'Repeat (2+ orders)' END AS customer_type, COUNT(*) AS customers, ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS pct FROM cust_orders GROUP BY 1;
+-- Insight: Repeat 27,053 (65.9%), New 14,024 (34.1%). Strong retention.
+
+-- 5.8 Payment method
+SELECT payment_method, COUNT(DISTINCT order_id) AS orders, ROUND(100.0 * COUNT(DISTINCT order_id) / SUM(COUNT(DISTINCT order_id)) OVER (), 1) AS pct FROM sales_clean GROUP BY payment_method ORDER BY orders DESC;
+-- Insight: UPI 43,383 (42.0%) biggest. UPI + Cards = 74.9% digital. COD only 12%.
+
+-- 5.9 Discount vs Margin
+SELECT discount_pct, ROUND(SUM(item_total)) AS revenue, ROUND(100.0 * SUM(profit) / SUM(item_total), 1) AS margin_pct FROM sales_clean GROUP BY discount_pct ORDER BY discount_pct;
+-- Insight: 0% discount margin 29.9%, 30% discount margin 0.2% - almost zero profit.
+
+-- 5.10 Delivery performance
+SELECT ROUND(AVG(delivered_date - order_date::date), 1) AS avg_delivery_days, ROUND(100.0 * COUNT(*) FILTER (WHERE delivered_date > promised_date) / COUNT(*), 1) AS late_pct FROM orders WHERE order_status = 'Delivered';
+-- Insight: Avg 6.5 days, Late 49.8%. Almost half orders late - biggest problem.
+
+-- 5.11 Late vs Rating
+SELECT CASE WHEN o.delivered_date > o.promised_date THEN 'Late' ELSE 'On time' END AS delivery, COUNT(*) AS reviews, ROUND(AVG(r.rating), 2) AS avg_rating FROM orders o JOIN reviews r ON o.order_id = r.order_id WHERE o.order_status = 'Delivered' GROUP BY 1;
+-- Insight: On-time 4.10, Late 2.81 - drop of 1.29 points.
+
+-- 5.12 Order status share
+SELECT order_status, COUNT(*) AS orders, ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS pct FROM orders GROUP BY order_status ORDER BY orders DESC;
+-- Insight: Delivered 86.1%, Cancelled 6.9%, Returned 4.0%, Shipped 3.1%. Cancel + Return = 10.9%.
